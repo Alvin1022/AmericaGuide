@@ -811,5 +811,374 @@
     "note": "位於 Fulton Market 三樓的時髦現代地中海料理餐廳，擁有大量綠植與暖色調燈光。推薦煙燻鮪魚塔塔、烤羊肉串、現烤餅皮與鷹嘴豆泥，空間寬敞具設計感，非常適合商務晚餐或朋友小酌。",
     "address": "302 N Green St 3rd Floor, Chicago, IL 60607",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Aba+302+N+Green+St+Chicago+IL"
+  },
+  {
+    "id": "us-053",
+    "name": "1 Rollins Rd",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🏙️ 必訪景點/地標",
+    "rating": 4.0,
+    "tags": [
+      "#Millbrae",
+      "#SFO機場周邊",
+      "#停車補給"
+    ],
+    "note": "Millbrae 鄰近舊金山機場（SFO）與 In-N-Out Burger 的交通補給據點。",
+    "address": "1 Rollins Rd, Millbrae, CA 94030",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=1+Rollins+Rd+Millbrae+CA+94030"
+  },
+  {
+    "id": "us-054",
+    "name": "Krispy Kreme",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🍽️ 精選美食",
+    "rating": 4.3,
+    "tags": [
+      "#經典甜甜圈",
+      "#美式甜點",
+      "#現烤糖霜"
+    ],
+    "note": "全美經典連鎖甜甜圈專賣店，招牌 Original Glazed 原味糖霜甜甜圈熱騰騰出爐鬆軟香甜，適合買整盒分享或搭配咖啡。",
+    "address": "2146 Leghorn St, Mountain View, CA 94043",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Krispy+Kreme+2146+Leghorn+St+Mountain+View+CA"
+  },
+  {
+    "id": "us-055",
+    "name": "Wingstop",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🍽️ 精選美食",
+    "rating": 3.1,
+    "tags": [
+      "#美式炸雞翅",
+      "#檸檬胡椒雞翅",
+      "#宵夜外帶"
+    ],
+    "note": "主打現炸多口味美式雞翅與去骨雞塊，經典檸檬胡椒（Lemon Pepper）與路易斯安那乾粉風味搭配調味薯條深受喜愛，營業至深夜。",
+    "address": "530 Showers Dr Space AA08, Mountain View, CA 94040",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Wingstop+530+Showers+Dr+Mountain+View+CA"
+  },
+  {
+    "id": "us-056",
+    "name": "Five Guys",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🥩 美式牛排/漢堡",
+    "rating": 4.4,
+    "tags": [
+      "#美式漢堡",
+      "#免費花生",
+      "#現炸薯條"
+    ],
+    "note": "現點現煎多汁手打牛肉漢堡，所有配料免費自由客製，現炸帶皮粗薯條份量超豪邁，店內還有免費帶殼花生無限吃。",
+    "address": "2580 W El Camino Real, Mountain View, CA 94040",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Five+Guys+2580+W+El+Camino+Real+Mountain+View+CA"
+  },
+  {
+    "id": "us-057",
+    "name": "On Store Palo Alto Stanford",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🛍️ 購物採買",
+    "rating": 4.3,
+    "tags": [
+      "#瑞士On昂跑",
+      "#跑鞋運動服飾",
+      "#史丹佛購物中心"
+    ],
+    "note": "瑞士知名機能跑鞋品牌 On（昂跑）位於史丹佛購物中心的官方專門店，集結全系列 Cloud 跑鞋與運動服飾，試穿款式齊全。",
+    "address": "180 El Camino Real, Stanford Shopping Center Space 6-A, Palo Alto, CA 94304",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=On+Store+Palo+Alto+Stanford+Shopping+Center"
+  },
+  {
+    "id": "us-058",
+    "name": "史丹佛購物中心（Stanford Shopping Center）",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🛍️ 購物採買",
+    "rating": 4.5,
+    "tags": [
+      "#露天精品商場",
+      "#PaloAlto",
+      "#精品品牌雲集"
+    ],
+    "note": "鄰近史丹佛大學的北加州頂級露天戶外精品購物中心，花木扶疏環境優雅，匯集 Louis Vuitton、Apple、On、Nordstrom 與各式人氣餐飲。",
+    "address": "660 Stanford Shopping Center, Palo Alto, CA 94304",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Stanford+Shopping+Center+660+Palo+Alto+CA"
+  },
+  {
+    "id": "us-059",
+    "name": "Nick the Greek",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🍜 異國/亞洲料理",
+    "rating": 4.3,
+    "tags": [
+      "#CastroSt美食",
+      "#希臘料理",
+      "#現烤捲餅"
+    ],
+    "note": "位於 Mountain View Castro St 的人氣希臘街頭料理，招牌現烤沙威瑪捲餅（Gyros）、炭烤肉串（Souvlaki）搭配優格黃瓜醬清爽開胃。",
+    "address": "298 Castro St, Mountain View, CA 94041",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nick+the+Greek+298+Castro+St+Mountain+View+CA"
+  },
+  {
+    "id": "us-060",
+    "name": "Walmart Supercenter",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🛍️ 購物採買",
+    "rating": 3.9,
+    "tags": [
+      "#美式大賣場",
+      "#日用品採買",
+      "#MountainView"
+    ],
+    "note": "Mountain View 大型綜合超級市場，生鮮食品、零食伴手禮、藥妝、家電與生活用品一應俱全，價格實惠方便一次補齊。",
+    "address": "600 Showers Dr, Mountain View, CA 94040",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Walmart+Supercenter+600+Showers+Dr+Mountain+View+CA"
+  },
+  {
+    "id": "us-061",
+    "name": "Target",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🛍️ 購物採買",
+    "rating": 3.9,
+    "tags": [
+      "#美式百貨超市",
+      "#質感選物",
+      "#SanAntonio商圈"
+    ],
+    "note": "緊鄰 Walmart 的知名美式連鎖百貨，陳列明亮整潔，適合採購居家選物、美妝保養、運動服飾、藥品與零食，營業至午夜。",
+    "address": "555 Showers Dr, Mountain View, CA 94040",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Target+555+Showers+Dr+Mountain+View+CA"
+  },
+  {
+    "id": "us-062",
+    "name": "Google Stierlin Court",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🏙️ 必訪景點/地標",
+    "rating": 4.2,
+    "tags": [
+      "#Google園區",
+      "#MountainView",
+      "#科技辦公室"
+    ],
+    "note": "Google 位於 Mountain View Stierlin Court 聚落的辦公園區。",
+    "address": "Stierlin Ct, Mountain View, CA 94043",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Google+Stierlin+Court+Mountain+View+CA"
+  },
+  {
+    "id": "us-063",
+    "name": "2061 Stierlin Ct",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🏙️ 必訪景點/地標",
+    "rating": 4.2,
+    "tags": [
+      "#Google園區",
+      "#MountainView",
+      "#辦公據點"
+    ],
+    "note": "Mountain View Stierlin Court 科技園區辦公大樓據點。",
+    "address": "2061 Stierlin Ct, Mountain View, CA 94043",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=2061+Stierlin+Ct+Mountain+View+CA+94043"
+  },
+  {
+    "id": "us-064",
+    "name": "Google 2015",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🏙️ 必訪景點/地標",
+    "rating": 3.9,
+    "tags": [
+      "#Google園區",
+      "#MountainView",
+      "#辦公大樓"
+    ],
+    "note": "Google 位於 Mountain View 的 2015 號辦公大樓。",
+    "address": "2015 Stierlin Ct, Mountain View, CA 94043",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Google+2015+Stierlin+Ct+Mountain+View+CA"
+  },
+  {
+    "id": "us-065",
+    "name": "In-N-Out Burger",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🥩 美式牛排/漢堡",
+    "rating": 4.5,
+    "tags": [
+      "#加州必吃漢堡",
+      "#隱藏菜單AnimalStyle",
+      "#SFO機場旁"
+    ],
+    "note": "美西最具代表性的現做漢堡名店，位於 Millbrae 鄰近 SFO 機場與 101 號公路。必點雙層起司漢堡（Double-Double）與隱藏菜單 Animal Style 薯條。",
+    "address": "11 Rollins Rd, Millbrae, CA 94030",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=In-N-Out+Burger+11+Rollins+Rd+Millbrae+CA"
+  },
+  {
+    "id": "us-066",
+    "name": "Safeway Deli",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🍽️ 精選美食",
+    "rating": 3.0,
+    "tags": [
+      "#超市熟食",
+      "#現做三明治",
+      "#快速簡餐"
+    ],
+    "note": "Safeway 超市內的熟食專區，提供現做三明治、烤雞、沙拉與熱湯，出差忙碌時快速解決一餐的便利選擇。",
+    "address": "580 N Rengstorff Ave, Mountain View, CA 94043",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Safeway+Deli+580+N+Rengstorff+Ave+Mountain+View+CA"
+  },
+  {
+    "id": "us-067",
+    "name": "FIH Health & Biotech, A Foxconn Company",
+    "region": "矽谷 (Silicon Valley)",
+    "type": "🏙️ 必訪景點/地標",
+    "rating": 4.5,
+    "tags": [
+      "#鴻海生技",
+      "#醫療設備",
+      "#加州據點"
+    ],
+    "note": "鴻海集團旗下醫療設備與生技研發製造據點（加州聖地牙哥廠區）。",
+    "address": "9560 Waples St, San Diego, CA 92121",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=FIH+Health+Biotech+9560+Waples+St+San+Diego+CA"
+  },
+  {
+    "id": "us-068",
+    "name": "Il Porcellino",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍽️ 精選美食",
+    "rating": 4.8,
+    "tags": [
+      "#RiverNorth",
+      "#現做手工義大利麵",
+      "#聚餐首選",
+      "#氛圍熱鬧時髦"
+    ],
+    "note": "從 Hyatt Place River North 步行僅 3 分鐘，高評價義式餐廳（4.8★）。主打現做手工義大利麵、義式烤肉與開胃小點，氛圍熱鬧時髦，人均約 $45-$80，建議提前訂位。",
+    "address": "59 W Hubbard St, Chicago, IL 60654",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Il+Porcellino+59+W+Hubbard+St+Chicago+IL"
+  },
+  {
+    "id": "us-069",
+    "name": "Doc B's Restaurant",
+    "region": "芝加哥 (Chicago)",
+    "type": "🥩 美式牛排/漢堡",
+    "rating": 4.7,
+    "tags": [
+      "#RiverNorth",
+      "#美式家常料理",
+      "#漢堡牛排沙拉",
+      "#聚餐首選"
+    ],
+    "note": "從 Hyatt Place River North 步行約 7 分鐘，人氣美式家常餐廳（4.7★）。提供漢堡、牛排、Wok Bowls 與新鮮沙拉，菜單多元彈性高、接受度廣，人均約 $40-$75。",
+    "address": "55 E Grand Ave, Chicago, IL 60611",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Doc+Bs+Restaurant+55+E+Grand+Ave+Chicago+IL"
+  },
+  {
+    "id": "us-070",
+    "name": "AMBAR Restaurant",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍜 異國/亞洲料理",
+    "rating": 4.8,
+    "tags": [
+      "#RiverNorth",
+      "#巴爾幹風味",
+      "#無限量分食",
+      "#高CP值吃到飽"
+    ],
+    "note": "從 Hyatt Place River North 步行約 8 分鐘，芝加哥超人氣巴爾幹風味餐廳（4.8★）。提供特色小點無限量分食吃到飽（約 $72），菜色豐富精緻且最容易控管多人聚餐預算。",
+    "address": "700 N Clark St, Chicago, IL 60654",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=AMBAR+Restaurant+700+N+Clark+St+Chicago+IL"
+  },
+  {
+    "id": "us-071",
+    "name": "River North Bistro",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍽️ 精選美食",
+    "rating": 4.5,
+    "tags": [
+      "#RiverNorth",
+      "#歐陸餐酒館",
+      "#全天候供餐",
+      "#早午餐晚餐"
+    ],
+    "note": "從 Hyatt Place River North 步行約 9 分鐘的歐陸餐酒館（4.5★）。全天候供餐、價位親民（人均約 $33-$60），無論早午餐或晚餐聚會都非常合適。",
+    "address": "660 N State St, Chicago, IL 60654",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=River+North+Bistro+660+N+State+St+Chicago+IL"
+  },
+  {
+    "id": "us-072",
+    "name": "Sunda New Asian",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍜 異國/亞洲料理",
+    "rating": 4.5,
+    "tags": [
+      "#RiverNorth",
+      "#新派亞洲料理",
+      "#壽司熱炒點心",
+      "#氣氛時尚熱鬧"
+    ],
+    "note": "離 Hyatt Place River North 步行僅 1 分鐘！人氣新派亞洲料理（4.5★），壽司、熱炒與港點一應俱全，氣氛時尚熱鬧適合多人聚餐，人均約 $65-$105，建議提前訂位。",
+    "address": "110 W Illinois St, Chicago, IL 60654",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sunda+New+Asian+110+W+Illinois+St+Chicago+IL"
+  },
+  {
+    "id": "us-073",
+    "name": "Crying Tiger",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍜 異國/亞洲料理",
+    "rating": 4.8,
+    "tags": [
+      "#RiverNorth",
+      "#現代東南亞料理",
+      "#泰式炭烤咖哩",
+      "#創意調酒"
+    ],
+    "note": "從 Hyatt Place River North 步行約 3 分鐘，高評價現代東南亞料理（4.8★）。主打泰式炭烤、香濃咖哩與創意調酒，菜色適合多人分食共享，人均約 $55-$90。",
+    "address": "51 W Hubbard St, Chicago, IL 60610",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Crying+Tiger+51+W+Hubbard+St+Chicago+IL"
+  },
+  {
+    "id": "us-074",
+    "name": "Star of Siam",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍜 異國/亞洲料理",
+    "rating": 4.1,
+    "tags": [
+      "#RiverNorth",
+      "#傳統泰式料理",
+      "#炒河粉綠咖哩",
+      "#價位親民"
+    ],
+    "note": "從 Hyatt Place River North 步行僅 4 分鐘的老牌傳統泰式餐廳（4.1★）。經典泰式炒河粉與綠咖哩口味道地，菜色豐富多元且價位親民（人均約 $25-$45）。",
+    "address": "11 E Illinois St, Chicago, IL 60611",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Star+of+Siam+11+E+Illinois+St+Chicago+IL"
+  },
+  {
+    "id": "us-075",
+    "name": "Nan Xiang Soup Dumplings",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍜 異國/亞洲料理",
+    "rating": 4.7,
+    "tags": [
+      "#RiverNorth",
+      "#江浙點心",
+      "#現蒸小籠包",
+      "#圓桌適合聚餐"
+    ],
+    "note": "從 Hyatt Place River North 步行約 5 分鐘，紐約爆紅來芝加哥展店的南翔小籠包（4.7★）。現蒸小籠湯包與江浙熱炒道地美味，備有圓桌非常適合 5 人共享，人均約 $33-$60。",
+    "address": "35 W Ontario St, Chicago, IL 60654",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Nan+Xiang+Soup+Dumplings+35+W+Ontario+St+Chicago+IL"
+  },
+  {
+    "id": "us-076",
+    "name": "Niu Japanese Fusion Lounge",
+    "region": "芝加哥 (Chicago)",
+    "type": "🍜 異國/亞洲料理",
+    "rating": 4.4,
+    "tags": [
+      "#RiverNorth",
+      "#日式融合料理",
+      "#創意壽司麵食",
+      "#空間寬敞"
+    ],
+    "note": "從 Hyatt Place River North 步行約 14 分鐘（鄰近 AMC 影城與 Navy Pier），高質感日式融合料理（4.4★）。提供創意壽司、日式麵食與清酒調酒，空間寬敞適合午晚餐聚會，人均約 $45-$80。",
+    "address": "332 E Illinois St, Chicago, IL 60611",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Niu+Japanese+Fusion+Lounge+332+E+Illinois+St+Chicago+IL"
   }
 ]
