@@ -3,7 +3,7 @@
     "id": "us-001",
     "name": "奧黑爾國際機場",
     "region": "芝加哥 (Chicago)",
-    "type": "🏙️ 必訪景點/交通",
+    "type": "🏢 辦公/交通據點",
     "rating": 4.7,
     "tags": [
       "#國際機場",
@@ -18,7 +18,7 @@
     "id": "us-002",
     "name": "Swift & Sons",
     "region": "芝加哥 (Chicago)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#經典牛排",
@@ -34,7 +34,7 @@
     "id": "us-003",
     "name": "芝加哥：麥當勞50周年旗艦店",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#麥當勞旗艦店",
@@ -95,7 +95,7 @@
     "id": "us-007",
     "name": "Michael Jordan's Steak House Chicago",
     "region": "芝加哥 (Chicago)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#喬丹牛排",
@@ -140,7 +140,7 @@
     "id": "us-010",
     "name": "Portillo's & Barnelli's Chicago",
     "region": "芝加哥 (Chicago)",
-    "type": "🍜 異國/亞洲料理",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#牛肉三明治",
@@ -155,7 +155,7 @@
     "id": "us-011",
     "name": "Gordon Ramsay Burger - Chicago",
     "region": "芝加哥 (Chicago)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#地獄廚神",
@@ -170,7 +170,7 @@
     "id": "us-012",
     "name": "Giordano's",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.7,
     "tags": [
       "#深盤披薩",
@@ -201,7 +201,7 @@
     "id": "us-014",
     "name": "Texas Roadhouse",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#美式牛排",
@@ -307,7 +307,7 @@
     "id": "us-021",
     "name": "Google 2017",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🏙️ 必訪景點/地標",
+    "type": "🏢 辦公/交通據點",
     "rating": 4.7,
     "tags": [
       "#Google總部",
@@ -461,7 +461,7 @@
     "id": "us-031",
     "name": "Au Cheval",
     "region": "芝加哥 (Chicago)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#FultonMarket",
@@ -478,7 +478,7 @@
     "id": "us-032",
     "name": "Lou Malnati's Pizzeria（River North 店）",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.5,
     "tags": [
       "#芝加哥",
@@ -494,7 +494,7 @@
     "id": "us-033",
     "name": "The Purple Pig",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.5,
     "tags": [
       "#芝加哥",
@@ -510,7 +510,7 @@
     "id": "us-034",
     "name": "Wildberry Pancakes & Cafe",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "☕ 咖啡/早午餐/甜點",
     "rating": 4.6,
     "tags": [
       "#芝加哥",
@@ -623,7 +623,7 @@
     "id": "us-041",
     "name": "The Boiling Crab（San Jose）",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.5,
     "tags": [
       "#矽谷",
@@ -639,7 +639,7 @@
     "id": "us-042",
     "name": "Philz Coffee（Sunnyvale）",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🍽️ 精選美食",
+    "type": "☕ 咖啡/早午餐/甜點",
     "rating": 4.6,
     "tags": [
       "#矽谷",
@@ -655,7 +655,7 @@
     "id": "us-043",
     "name": "Urban Plates",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🍽️ 精選美食",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.6,
     "tags": [
       "#Sunnyvale市區",
@@ -703,7 +703,7 @@
     "id": "us-046",
     "name": "Doppio Zero Mountain View",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.3,
     "tags": [
       "#CastroSt商圈",
@@ -719,7 +719,7 @@
     "id": "us-047",
     "name": "River Roast",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.6,
     "tags": [
       "#RiverNorth",
@@ -735,7 +735,7 @@
     "id": "us-048",
     "name": "Pizzeria Portofino",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.9,
     "tags": [
       "#RiverNorth",
@@ -751,7 +751,7 @@
     "id": "us-049",
     "name": "Girl & The Goat",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.7,
     "tags": [
       "#FultonMarket",
@@ -784,7 +784,7 @@
     "id": "us-051",
     "name": "The Publican",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.5,
     "tags": [
       "#FultonMarket",
@@ -800,7 +800,7 @@
     "id": "us-052",
     "name": "Aba",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.8,
     "tags": [
       "#FultonMarket",
@@ -816,7 +816,7 @@
     "id": "us-053",
     "name": "1 Rollins Rd",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🏙️ 必訪景點/地標",
+    "type": "🏢 辦公/交通據點",
     "rating": 4.0,
     "tags": [
       "#Millbrae",
@@ -831,7 +831,7 @@
     "id": "us-054",
     "name": "Krispy Kreme",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🍽️ 精選美食",
+    "type": "☕ 咖啡/早午餐/甜點",
     "rating": 4.3,
     "tags": [
       "#經典甜甜圈",
@@ -846,7 +846,7 @@
     "id": "us-055",
     "name": "Wingstop",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🍽️ 精選美食",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 3.1,
     "tags": [
       "#美式炸雞翅",
@@ -861,7 +861,7 @@
     "id": "us-056",
     "name": "Five Guys",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.4,
     "tags": [
       "#美式漢堡",
@@ -951,7 +951,7 @@
     "id": "us-062",
     "name": "Google Stierlin Court",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🏙️ 必訪景點/地標",
+    "type": "🏢 辦公/交通據點",
     "rating": 4.2,
     "tags": [
       "#Google園區",
@@ -966,7 +966,7 @@
     "id": "us-063",
     "name": "2061 Stierlin Ct",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🏙️ 必訪景點/地標",
+    "type": "🏢 辦公/交通據點",
     "rating": 4.2,
     "tags": [
       "#Google園區",
@@ -981,7 +981,7 @@
     "id": "us-064",
     "name": "Google 2015",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🏙️ 必訪景點/地標",
+    "type": "🏢 辦公/交通據點",
     "rating": 3.9,
     "tags": [
       "#Google園區",
@@ -996,7 +996,7 @@
     "id": "us-065",
     "name": "In-N-Out Burger",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.5,
     "tags": [
       "#加州必吃漢堡",
@@ -1011,7 +1011,7 @@
     "id": "us-066",
     "name": "Safeway Deli",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🍽️ 精選美食",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 3.0,
     "tags": [
       "#超市熟食",
@@ -1026,7 +1026,7 @@
     "id": "us-067",
     "name": "FIH Health & Biotech, A Foxconn Company",
     "region": "矽谷 (Silicon Valley)",
-    "type": "🏙️ 必訪景點/地標",
+    "type": "🏢 辦公/交通據點",
     "rating": 4.5,
     "tags": [
       "#鴻海生技",
@@ -1041,7 +1041,7 @@
     "id": "us-068",
     "name": "Il Porcellino",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.8,
     "tags": [
       "#RiverNorth",
@@ -1057,7 +1057,7 @@
     "id": "us-069",
     "name": "Doc B's Restaurant",
     "region": "芝加哥 (Chicago)",
-    "type": "🥩 美式牛排/漢堡",
+    "type": "🥩 牛排/漢堡/美式",
     "rating": 4.7,
     "tags": [
       "#RiverNorth",
@@ -1089,7 +1089,7 @@
     "id": "us-071",
     "name": "River North Bistro",
     "region": "芝加哥 (Chicago)",
-    "type": "🍽️ 精選美食",
+    "type": "🍽️ 質感餐館/歐陸義式",
     "rating": 4.5,
     "tags": [
       "#RiverNorth",
